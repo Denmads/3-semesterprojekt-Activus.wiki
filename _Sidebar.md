@@ -4,9 +4,9 @@
 
 * [Agenda](https://docs.google.com/document/d/1Q-eYTC2C_UoFIunKEkB14iIBE-K4hZLlpM5p7O1Htts/edit)
 * [Reports](https://docs.google.com/document/d/1iqfWer7oOVz5Pe-1ePbYdMNBGdQJdO9CPJCRrwjdvFI/edit)
-* [Dokumentes](https://drive.google.com/drive/folders/1VO-HJjfwQ3gSVlom-TMxZwsJKeufSTMB?ths=true)
-* [Krav]()
-* [Userstory og useCase]()
+* [Documents](https://drive.google.com/drive/folders/1VO-HJjfwQ3gSVlom-TMxZwsJKeufSTMB?ths=true)
+* [Requirements]()
+* [Userstory and useCase]()
 
 
 
@@ -17,4 +17,4 @@
 * [Cooperation](https://docs.google.com/document/d/1UxBQo3drKHa37s6kS39-5qjLiWxIDnPHbAGQDGD056U/edit#heading=h.8lt2sfkxuhp1)
 
 **Ekstre**
-* [Project room bookning](https://mitsdu.sdu.dk/booking/default.aspx)
+* [Project room booking](https://mitsdu.sdu.dk/booking/default.aspx)
