@@ -5,7 +5,7 @@
 * [Agenda](https://docs.google.com/document/d/1Q-eYTC2C_UoFIunKEkB14iIBE-K4hZLlpM5p7O1Htts/edit)
 * [Reports](https://docs.google.com/document/d/1iqfWer7oOVz5Pe-1ePbYdMNBGdQJdO9CPJCRrwjdvFI/edit)
 * [Dokumentes](https://drive.google.com/drive/folders/1VO-HJjfwQ3gSVlom-TMxZwsJKeufSTMB?ths=true)
-* [Krav](<a href="https://docs.google.com/document/d/1Q-eYTC2C_UoFIunKEkB14iIBE-K4hZLlpM5p7O1Htts/edit/" target="_blank">example</a>)
+* [Krav]<a href="https://docs.google.com/document/d/1Q-eYTC2C_UoFIunKEkB14iIBE-K4hZLlpM5p7O1Htts/edit/" target="_blank">Krav</a>
 * [Userstory og useCase]()
 
 
