@@ -1,6 +1,6 @@
 **Projekt**
 
-* [Logbog](https://github.com/Diplom-Software2018/Anden-semester/wiki/Logbogen-for-Implementering)
+* [Logbog](https://docs.google.com/document/d/171bg5-eD9xdTMnmlmLq704HxR-Ahl0IUfx__2ATetxk/edit)
 * [Dagsorden](https://github.com/Diplom-Software2018/Anden-semester/wiki/Dagsorden)
 * [Referater](https://github.com/Diplom-Software2018/Anden-semester/wiki/Referater)
 * [TidsPlanen](https://github.com/Diplom-Software2018/Anden-semester/wiki/Tidsplan)
