@@ -12,4 +12,4 @@
 
 
 **Gruppe**
-* [Kontakt oplysninger]()
+* [Kontakt oplysninger](https://github.com/Denmads/3-semesterprojekt-fitness/wiki/Contact-Informations)
