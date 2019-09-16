@@ -15,3 +15,6 @@
 **Gruppe**
 * [Kontakt oplysninger](https://github.com/Denmads/3-semesterprojekt-fitness/wiki/Contact-Informations)
 * [Cooperation](https://docs.google.com/document/d/1UxBQo3drKHa37s6kS39-5qjLiWxIDnPHbAGQDGD056U/edit#heading=h.8lt2sfkxuhp1)
+
+**Ekstre**
+* [Project room bookning](https://mitsdu.sdu.dk/booking/default.aspx)
